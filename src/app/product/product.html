@@ -1,0 +1,36 @@
+<div class="row g-4" >
+  @for (item of product; track item.id) {
+    <div class="col-lg-3 col-md-4 col-sm-6">
+      <div class="card h-100">
+        <img [src]="item.image" class="card-img-top" alt="">
+        <div class="card-body">
+          <h5 class="card-title">{{ item.title }}</h5>
+          <p class="card-text">{{ item.price }}</p>
+          <a [routerLink]="['/singleview-list', item.id]">
+             Go To
+          </a>
+        </div>
+      </div>
+    </div>
+  }
+</div>
+
+
+
+
+
+<!-- 
+@for(item of product;track item.id){
+        <div class="row">
+    <div class="col">
+<div class="card" style="width: 18rem;">
+  <img src="{{item.image}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5>{{item.title}}</h5>
+    <p class="card-text">{{item.price}}</p>
+    <a [routerLink]="['singleveiw-list',item.id]" class="btn btn-primary">Go To</a>
+  </div>
+</div>
+</div>
+</div>
+} -->

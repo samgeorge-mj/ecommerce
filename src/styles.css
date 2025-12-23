@@ -1,0 +1,58 @@
+div{
+    background-color: lightslategray;
+    /* margin: 20px; */
+}
+h1{
+    background-color: aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+    color: darkslategray;
+}
+footer{
+    background-color: lightslategray;
+}
+p{
+    color: navy;
+}
+.center-img {
+  display: block;
+  margin: auto;
+}
+.img-container img {
+height: 100px;
+  display: block;
+  margin: 0 auto;
+}
+.carousel-container {
+    max-width: 1000px;    /* medium width */
+    margin: 20px auto;   /* center horizontally */
+}
+/* .carousel-container img {
+    height: 400px;       // medium height 
+    object-fit: cover;   //keep image ratio
+    border-radius: 10px;    //optional
+} */
+.round-image {
+    border-radius: 12px;
+}
+.carousel-wrapper {
+    max-width: 800px;      /* medium width */
+    margin: 40px auto;     /* center horizontally */
+}
+.carousel-wrapper img {
+    height: 400px;         /* medium height */
+    object-fit: cover;    /* keep image ratio */
+    border-radius: 10px;  /* optional */
+}
+#div1{
+    background-color: lightslategray;
+}
+.card-img-top {
+  height: 200px;
+  /* object-fit: cover; */
+  display: flex;
+}
+.carousel-inner img {
+  width: 600px;
+  height: 400px;
+  margin: auto; 
+}
